@@ -1,0 +1,14 @@
+numpy
+pandas
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+plotly
+folium
+branca
+requests
+ipywidgets
+itables
+jupyter
